@@ -1,5 +1,5 @@
 {
-  "version": "1.54.0",
-  "notes": "New Car tab: control a car through any SMS-based GSM car-control kit. Save the kit's number and command words, then tap Lock, Unlock, Open boot, Where is my car, Cut engine, Restore engine. Thozha opens your Messages with the command typed and you tap Send. Voice commands in English and Tamil (lock the car, open the boot, where is my car)."
-  ,"apkUrl": "https://dharunsabari.github.io/Thozha_Backend/Thozha-debug.apk?v=1.54.0"
+  "version": "1.55.0",
+  "notes": "New Travel tab: an AI trip planner. Type where you want to go (one or many cities), dates or days, travellers and themes, and get a day-by-day plan plus an Economy / Comfort / Luxury budget estimate. Save and share trips, compare and book on the providers' own sites (flights, IRCTC, redBus, hotels), split group expenses, set passport expiry reminders, and keep emergency numbers handy. Thozha does not book or take payment, and prices are rough estimates."
+  ,"apkUrl": "https://dharunsabari.github.io/Thozha_Backend/Thozha-debug.apk?v=1.55.0"
 }
