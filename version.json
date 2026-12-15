@@ -1,5 +1,5 @@
 {
-  "version": "1.56.0",
-  "notes": "Travel planner upgrade: your trip plan now shows as colourful day cards, and you can tell the planner what to change in your own words (make it 10 days, skip a city, cheaper, slower pace, more people) and it rewrites the plan and budget. New PDF report: a professional trip book with cover photo, day-by-day pages with photos of the places, events and festivals, budget, checklist and links. Open it or share it on WhatsApp. Photos need internet when you create the PDF."
-  ,"apkUrl": "https://arasu-chi.github.io/Thozha_Backend/Thozha-debug.apk?v=1.56.0"
+  "version": "1.57.0",
+  "notes": "Pay by mobile number: type the receiver's mobile number and pick their UPI app, and Thozha prepares the UPI ID for you. Thozha remembers the right app for each number, shows how many times and how much you have paid each payee, and History has a Repeat button for regular payments. Always check the name shown in your UPI app before entering your PIN."
+  ,"apkUrl": "https://arasu-chi.github.io/Thozha_Backend/Thozha-debug.apk?v=1.57.0"
 }
