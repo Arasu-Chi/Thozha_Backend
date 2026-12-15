@@ -1,5 +1,5 @@
 {
-  "version": "1.57.0",
-  "notes": "Pay by mobile number: type the receiver's mobile number and pick their UPI app, and Thozha prepares the UPI ID for you. Thozha remembers the right app for each number, shows how many times and how much you have paid each payee, and History has a Repeat button for regular payments. Always check the name shown in your UPI app before entering your PIN."
-  ,"apkUrl": "https://arasu-chi.github.io/Thozha_Backend/Thozha-debug.apk?v=1.57.0"
+  "version": "1.58.0",
+  "notes": "Travel planner: paste or attach your own pre-plan, package options or AI prompt and the planner reads it to build your trip. Your days, travellers and style always win over numbers in the text, and a button fills the route and traveller count from your text. Plan changes, PDF report and photos work as before."
+  ,"apkUrl": "https://arasu-chi.github.io/Thozha_Backend/Thozha-debug.apk?v=1.58.0"
 }
