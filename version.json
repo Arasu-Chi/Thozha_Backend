@@ -1,5 +1,5 @@
 {
-  "version": "1.55.0",
-  "notes": "New Travel tab: an AI trip planner. Type where you want to go (one or many cities), dates or days, travellers and themes, and get a day-by-day plan plus an Economy / Comfort / Luxury budget estimate. Save and share trips, compare and book on the providers' own sites (flights, IRCTC, redBus, hotels), split group expenses, set passport expiry reminders, and keep emergency numbers handy. Thozha does not book or take payment, and prices are rough estimates."
-  ,"apkUrl": "https://arasu-chi.github.io/Thozha_Backend/Thozha-debug.apk?v=1.55.0"
+  "version": "1.56.0",
+  "notes": "Travel planner upgrade: your trip plan now shows as colourful day cards, and you can tell the planner what to change in your own words (make it 10 days, skip a city, cheaper, slower pace, more people) and it rewrites the plan and budget. New PDF report: a professional trip book with cover photo, day-by-day pages with photos of the places, events and festivals, budget, checklist and links. Open it or share it on WhatsApp. Photos need internet when you create the PDF."
+  ,"apkUrl": "https://arasu-chi.github.io/Thozha_Backend/Thozha-debug.apk?v=1.56.0"
 }
